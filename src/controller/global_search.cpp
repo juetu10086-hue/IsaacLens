@@ -8,14 +8,7 @@
 #include <Dwmapi.h>
 #include <Uxtheme.h>
 
-#if __has_include("isaacbox_search_keywords.h")
-#include "isaacbox_search_keywords.h"
-#else
-// The optional upstream keyword dataset is not part of the source checkout.
-namespace isaac_lens::controller::isaacbox_search {
-inline std::wstring_view KeywordsFor(char, int) noexcept { return {}; }
-}
-#endif
+#include "optional_search_keywords.h"
 #include "text_utils.h"
 #include "ui_dark_theme.h"
 #include "ui_helpers.h"

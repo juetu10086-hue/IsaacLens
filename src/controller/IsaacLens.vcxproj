@@ -213,6 +213,7 @@
     <ClInclude Include="room_entity_inspector.h" />
     <ClInclude Include="global_search.h" />
     <ClInclude Include="isaacbox_search_keywords.h" Condition="Exists('$(MSBuildProjectDirectory)\isaacbox_search_keywords.h')" />
+    <ClInclude Include="optional_search_keywords.h" />
     <ClInclude Include="enemy_operations.h" />
     <ClInclude Include="agent_protocol.h" />
     <ClInclude Include="agent_pipe_worker.h" />
