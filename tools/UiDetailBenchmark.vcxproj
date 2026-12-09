@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations"><ProjectConfiguration Include="Release|Win32"><Configuration>Release</Configuration><Platform>Win32</Platform></ProjectConfiguration></ItemGroup>
+  <PropertyGroup Label="Globals"><VCProjectVersion>18.0</VCProjectVersion><ProjectGuid>{01743FB5-25CA-4B99-86B1-D3260797B9DD}</ProjectGuid><WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion></PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration"><ConfigurationType>Application</ConfigurationType><UseDebugLibraries>false</UseDebugLibraries><PlatformToolset>v145</PlatformToolset><CharacterSet>Unicode</CharacterSet></PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup><TargetName>UiDetailBenchmark</TargetName><RendererSource Condition="'$(RendererSource)'==''">$(ProjectDir)..\src\controller\detail_renderer.cpp</RendererSource></PropertyGroup>
+  <ItemDefinitionGroup><ClCompile><WarningLevel>Level4</WarningLevel><TreatWarningAsError>true</TreatWarningAsError><LanguageStandard>stdcpp20</LanguageStandard><FunctionLevelLinking>true</FunctionLevelLinking><PreprocessorDefinitions>WIN32;NDEBUG;UNICODE;_UNICODE;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions><AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions><AdditionalIncludeDirectories>$(ProjectDir)..\src\controller;$(ProjectDir)..\src\shared;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories></ClCompile><Link><SubSystem>Console</SubSystem><OptimizeReferences>true</OptimizeReferences><AdditionalDependencies>comctl32.lib;imm32.lib;bcrypt.lib;dbghelp.lib;%(AdditionalDependencies)</AdditionalDependencies></Link></ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="ui_detail_benchmark.cpp" />
+    <ClCompile Include="..\src\controller\item_library_controller.cpp" />
+    <ClCompile Include="$(RendererSource)" />
+    <ClCompile Include="..\src\controller\detail_formatter.cpp" />
+    <ClCompile Include="..\src\controller\sqlite_item_database.cpp" />
+    <ClCompile Include="..\src\controller\database.cpp" />
+    <ClCompile Include="..\src\controller\recommendation_manager.cpp" />
+    <ClCompile Include="..\src\controller\trinket_catalog.cpp" />
+    <ClCompile Include="..\src\controller\search.cpp" />
+    <ClCompile Include="..\src\controller\text_utils.cpp" />
+    <ClCompile Include="..\src\controller\ui_helpers.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

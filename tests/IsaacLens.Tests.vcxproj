@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{A5A0463D-D196-4DF0-A5CE-39B4E81385D7}</ProjectGuid>
+    <RootNamespace>IsaacLensTests</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Label="Shared" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <OutDir>$(ProjectDir)..\test_artifacts\$(Configuration)\</OutDir>
+    <IntDir>$(ProjectDir)..\test_artifacts\obj\$(Configuration)\</IntDir>
+    <TargetName>IsaacLens.Controller.Tests</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;UNICODE;_UNICODE;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 /FS %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\src\controller;$(ProjectDir)..\src\shared;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>bcrypt.lib;comctl32.lib;gdiplus.lib;dwmapi.lib;uxtheme.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;UNICODE;_UNICODE;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 /FS %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(ProjectDir)..\src\controller;$(ProjectDir)..\src\shared;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>bcrypt.lib;comctl32.lib;gdiplus.lib;dwmapi.lib;uxtheme.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="controller_tests.cpp" />
+    <ClCompile Include="ui_interaction_regressions.cpp" />
+    <ClCompile Include="library_navigation_regressions.cpp" />
+    <ClCompile Include="room_catalog_regressions.cpp" />
+    <ClCompile Include="..\src\controller\room_catalog.cpp" />
+    <ClCompile Include="functional_hardening_regressions.cpp" />
+    <ClCompile Include="boss_practice_presets_tests.cpp" />
+    <ClCompile Include="detail_rendering_regressions.cpp" />
+    <ClCompile Include="portrait_scroll_regressions.cpp" />
+    <ClCompile Include="library_projection_regressions.cpp" />
+    <ClCompile Include="ime_input_routing_regressions.cpp" />
+    <ClCompile Include="image_pipeline_regressions.cpp" />
+    <ClCompile Include="page_transition_regressions.cpp" />
+    <ClCompile Include="control_commit_regressions.cpp" />
+    <ClCompile Include="layout_geometry_regressions.cpp" />
+    <ClCompile Include="ui_declutter_regressions.cpp" />
+    <ClCompile Include="interaction_polish_regressions.cpp" />
+    <ClCompile Include="..\src\controller\ui_visibility.cpp" />
+    <ClCompile Include="..\src\controller\ui_command_router.cpp" />
+    <ClCompile Include="page_layout_regressions.cpp" />
+    <ClCompile Include="..\src\controller\modifier_ui.cpp" />
+    <ClCompile Include="..\src\controller\ui_enemy_detail.cpp" />
+    <ClCompile Include="..\src\controller\ui_layout.cpp" />
+    <ClCompile Include="..\src\controller\ui_portrait_layout.cpp" />
+    <ClCompile Include="..\src\controller\ui_page_controller.cpp" />
+    <ClCompile Include="..\src\controller\ui_control_routing.cpp" />
+    <ClCompile Include="..\src\controller\ui_image_pipeline.cpp" />
+    <ClCompile Include="..\src\controller\ui_assets.cpp" />
+    <ClCompile Include="..\src\controller\trinket_library_panel.cpp" />
+    <ClCompile Include="..\src\controller\item_library_controls.cpp" />
+    <ClCompile Include="..\src\controller\ui_window_router.cpp" />
+    <ClCompile Include="..\src\controller\ui_quick_layout.cpp" />
+    <ClCompile Include="..\src\controller\detail_renderer.cpp" />
+    <ClCompile Include="..\src\controller\global_search.cpp" />
+    <ClCompile Include="..\src\controller\library_collection.cpp" />
+    <ClCompile Include="..\src\controller\item_detail_navigation.cpp" />
+    <ClCompile Include="..\src\controller\boss_practice_presets.cpp" />
+    <ClCompile Include="..\src\controller\ui_draw_router.cpp" />
+    <ClCompile Include="..\src\controller\agent_connection.cpp" />
+    <ClCompile Include="..\src\controller\agent_service.cpp" />
+    <ClCompile Include="..\src\controller\agent_pipe_worker.cpp" />
+    <ClCompile Include="..\src\controller\command_messages.cpp" />
+    <ClCompile Include="..\src\controller\agent_protocol.cpp" />
+    <ClCompile Include="..\src\controller\agent_result_router.cpp" />
+    <ClCompile Include="..\src\controller\agent_state_adapter.cpp" />
+    <ClCompile Include="..\src\controller\batch_commands.cpp" />
+    <ClCompile Include="..\src\controller\command_state.cpp" />
+    <ClCompile Include="..\src\controller\command_transport.cpp" />
+    <ClCompile Include="..\src\controller\game_labels.cpp" />
+    <ClCompile Include="..\src\controller\game_state.cpp" />
+    <ClCompile Include="..\src\controller\game_event_tracker.cpp" />
+    <ClCompile Include="..\src\controller\test_checkpoint.cpp" />
+    <ClCompile Include="..\src\controller\boss_practice_export.cpp" />
+    <ClCompile Include="..\src\controller\history_manager.cpp" />
+    <ClCompile Include="..\src\controller\hotkey_manager.cpp" />
+    <ClCompile Include="..\src\controller\item_operations.cpp" />
+    <ClCompile Include="..\src\controller\pickup_catalog.cpp" />
+    <ClCompile Include="..\src\controller\trinket_catalog.cpp" />
+    <ClCompile Include="..\src\controller\json_utils.cpp" />
+    <ClCompile Include="..\src\controller\loadout_manager.cpp" />
+    <ClCompile Include="..\src\controller\mutation_rules.cpp" />
+    <ClCompile Include="..\src\controller\modifier_requests.cpp" />
+    <ClCompile Include="..\src\controller\modifier_action.cpp" />
+    <ClCompile Include="..\src\controller\mutation_input.cpp" />
+    <ClCompile Include="..\src\controller\mutation_command_handlers.cpp" />
+    <ClCompile Include="..\src\controller\room_command_handlers.cpp" />
+    <ClCompile Include="..\src\controller\mutation_service.cpp" />
+    <ClCompile Include="..\src\controller\room_operations.cpp" />
+    <ClCompile Include="..\src\controller\search.cpp" />
+    <ClCompile Include="..\src\controller\text_utils.cpp" />
+    <ClCompile Include="..\src\controller\ui_helpers.cpp" />
+    <ClCompile Include="..\src\controller\ui_control_style.cpp" />
+    <ClInclude Include="..\src\controller\ui_control_style.h" />
+    <ClCompile Include="..\src\controller\ui_paint_buffer.cpp" />
+    <ClInclude Include="..\src\controller\ui_paint_buffer.h" />
+    <ClCompile Include="..\src\controller\ui_refresh_scheduler.cpp" />
+    <ClCompile Include="..\src\controller\value_transaction.cpp" />
+    <ClCompile Include="..\src\controller\win32_utils.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\src\controller\agent_connection.h" />
+    <ClInclude Include="..\src\controller\agent_state_adapter.h" />
+    <ClInclude Include="..\src\controller\game_event_tracker.h" />
+    <ClInclude Include="..\src\controller\test_checkpoint.h" />
+    <ClInclude Include="..\src\controller\history_manager.h" />
+    <ClInclude Include="..\src\controller\hotkey_manager.h" />
+    <ClInclude Include="..\src\controller\item_operations.h" />
+    <ClInclude Include="..\src\controller\pickup_catalog.h" />
+    <ClInclude Include="..\src\controller\trinket_operation_state.h" />
+    <ClInclude Include="..\src\controller\library_visit_retry.h" />
+    <ClInclude Include="..\src\controller\collection_replay_state.h" />
+    <ClInclude Include="..\src\controller\catalog_interaction_rules.h" />
+    <ClInclude Include="room_catalog_regressions.h" />
+    <ClInclude Include="page_transition_regressions.h" />
+    <ClInclude Include="layout_geometry_regressions.h" />
+    <ClInclude Include="ui_declutter_regressions.h" />
+    <ClInclude Include="..\src\controller\room_catalog.h" />
+    <ClInclude Include="..\src\controller\item_icon_rules.h" />
+    <ClInclude Include="..\src\controller\loadout_manager.h" />
+    <ClInclude Include="..\src\controller\mutation_service.h" />
+    <ClInclude Include="..\src\controller\search.h" />
+    <ClInclude Include="..\src\controller\ui_helpers.h" />
+    <ClInclude Include="..\src\controller\ui_floating_motion.h" />
+    <ClInclude Include="..\src\controller\ui_refresh_scheduler.h" />
+    <ClInclude Include="..\src\controller\value_transaction.h" />
+    <ClInclude Include="..\src\controller\win32_utils.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets" />
+</Project>

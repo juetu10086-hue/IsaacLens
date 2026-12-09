@@ -1,0 +1,206 @@
+#pragma once
+
+#include <Windows.h>
+
+#include <array>
+#include <cstdint>
+#include <string>
+#include <vector>
+
+#include "ui_types.h"
+#include "ui_wheel_scroll.h"
+
+namespace isaac_lens::controller {
+
+struct ModifierRowUi {
+    HWND label = nullptr;
+    HWND edit = nullptr;
+    HWND minus = nullptr;
+    HWND plus = nullptr;
+    HWND pin = nullptr;
+    HWND status = nullptr;
+};
+
+struct AppState {
+    HWND window = nullptr;
+    HWND process_text = nullptr;
+    HWND build_text = nullptr;
+    HWND agent_text = nullptr;
+    std::uint32_t agent_status = 0;
+    HWND role_text = nullptr;
+    HWND data_text = nullptr;
+    HWND state_text = nullptr;
+    HWND player_selector = nullptr;
+    HWND inject_button = nullptr;
+    HWND unload_button = nullptr;
+    HWND log_list = nullptr;
+    HWND item_id_edit = nullptr;
+    HWND search_edit = nullptr;
+    HWND global_search_button = nullptr;
+    HWND search_results = nullptr;
+    std::array<HWND, 7> search_filters{};
+    HWND search_filter_reset = nullptr;
+    HWND search_filter_status = nullptr;
+    HWND search_sort = nullptr;
+    HWND library_filter_toggle = nullptr;
+    HWND library_splitter = nullptr;
+    HWND owned_items = nullptr;
+    HWND item_header = nullptr;
+    HWND item_details = nullptr;
+    std::array<HWND, 4> detail_tabs{};
+    HWND detail_search = nullptr;
+    HWND detail_clear = nullptr;
+    HWND source_copy = nullptr;
+    HWND detail_filter_status = nullptr;
+    HWND detail_compact_toggle = nullptr;
+    HWND detail_back = nullptr;
+    HWND detail_more = nullptr;
+    bool detail_has_selection = false;
+    HWND portrait_toggle = nullptr;
+    HWND portrait_nav = nullptr;
+    std::array<HWND, 4> quick_tabs{};
+    HWND quick_hint = nullptr;
+    std::wstring operation_feedback = L"操作反馈 · 等待操作";
+    int quick_tab = 0;
+    bool portrait_quick_mode = false;
+    int portrait_scroll = 0;
+    int portrait_scroll_max = 0;
+    ui::WheelScroll portrait_wheel;
+    bool portrait_wheel_message_posted = false;
+    HWND pin_toggle = nullptr;
+    HWND hotkey_toggle = nullptr;
+    HWND hotkey_settings = nullptr;
+    HWND settings_status = nullptr;
+    HWND emergency_stop = nullptr;
+    HWND batch_edit = nullptr;
+    HWND batch_label = nullptr;
+    HWND resource_edit = nullptr;
+    HWND resource_label = nullptr;
+    HWND health_edit = nullptr;
+    HWND health_label = nullptr;
+    HWND life_edit = nullptr;
+    HWND life_label = nullptr;
+    HWND charge_edit = nullptr;
+    HWND charge_label = nullptr;
+    HWND trinket_edit = nullptr;
+    HWND trinket_label = nullptr;
+    HWND card_edit = nullptr;
+    HWND card_label = nullptr;
+    HWND pill_edit = nullptr;
+    HWND pill_label = nullptr;
+    HWND modifier_items_group = nullptr;
+    HWND modifier_values_group = nullptr;
+    HWND room_group = nullptr;
+    HWND room_status = nullptr;
+    HWND room_capability = nullptr;
+    HWND room_preset_combo = nullptr;
+    HWND room_reference = nullptr;
+    HWND teleport_panel = nullptr;
+    HWND trinket_panel = nullptr;
+    HWND room_target_edit = nullptr;
+    HWND room_enemy_edit = nullptr;
+    HWND room_pickup_edit = nullptr;
+    HWND pickup_category = nullptr;
+    HWND pickup_search = nullptr;
+    HWND pickup_item = nullptr;
+    HWND pickup_method = nullptr;
+    HWND pickup_count = nullptr;
+    HWND pickup_preview = nullptr;
+    HWND pickup_status = nullptr;
+    HWND speed_edit = nullptr;
+    HWND speed_label = nullptr;
+    HWND god_toggle = nullptr;
+    HWND god_label = nullptr;
+    HWND history_undo = nullptr;
+    HWND log_export = nullptr;
+    HWND game_event_filter = nullptr;
+    HWND game_event_clear = nullptr;
+    HWND game_event_status = nullptr;
+    HWND game_event_list = nullptr;
+    HWND game_event_label = nullptr;
+    HWND mutation_history_label = nullptr;
+    HWND runtime_log_label = nullptr;
+    HWND diag_export = nullptr;
+    HWND connection_diagnostics = nullptr;
+    HWND library_tools = nullptr;
+    HWND draft_apply = nullptr;
+    HWND draft_discard = nullptr;
+    HWND draft_status = nullptr;
+    HWND history_list = nullptr;
+    HWND recommendations = nullptr;
+    HWND enemy_group = nullptr;
+    HWND enemy_search = nullptr;
+    HWND enemy_list = nullptr;
+    HWND enemy_detail = nullptr;
+    HWND enemy_detail_body = nullptr;
+    std::array<HWND, 4> enemy_detail_tabs{};
+    HWND enemy_variant = nullptr;
+    HWND enemy_combat = nullptr;
+    HWND enemy_family = nullptr;
+    HWND enemy_area = nullptr;
+    HWND enemy_quantity = nullptr;
+    HWND enemy_generate = nullptr;
+    HWND enemy_status = nullptr;
+    HWND enemy_open_wiki = nullptr;
+    HWND pocket_group = nullptr;
+    HWND pocket_search = nullptr;
+    HWND pocket_list = nullptr;
+    HWND pocket_detail = nullptr;
+    HWND pocket_type = nullptr;
+    HWND pocket_slot = nullptr;
+    HWND pocket_assign = nullptr;
+    HWND pocket_spawn = nullptr;
+    HWND pocket_status = nullptr;
+    std::array<HWND, 4> pocket_tabs{};
+    std::array<HWND, 5> modifier_tabs{};
+    std::array<HWND, 3> quick_resource_edits{};
+    std::array<HWND, 3> quick_resource_labels{};
+    std::array<HWND, 6> quick_resource_buttons{};
+    std::array<ModifierRowUi, kModifierRowCount> modifier_rows{};
+    HWND modifier_tooltip = nullptr;
+    std::array<std::wstring, kModifierRowCount> modifier_tooltip_text{};
+    HWND loadout_save = nullptr;
+    HWND loadout_refresh = nullptr;
+    HWND loadout_list = nullptr;
+    HWND loadout_status = nullptr;
+    HWND loadout_name = nullptr;
+    HWND loadout_note = nullptr;
+    HWND loadout_role = nullptr;
+    HWND loadout_tags = nullptr;
+    std::array<HWND, 4> loadout_field_labels{};
+    HWND loadout_diff = nullptr;
+    HWND loadout_apply = nullptr;
+    HWND loadout_apply_resources = nullptr;
+    HWND loadout_apply_health = nullptr;
+    HWND loadout_apply_charge = nullptr;
+    HWND loadout_apply_trinkets = nullptr;
+    HWND loadout_apply_cards = nullptr;
+    HWND loadout_apply_pills = nullptr;
+    HWND loadout_apply_values = nullptr;
+    HWND checkpoint_create = nullptr;
+    HWND checkpoint_restore = nullptr;
+    HWND checkpoint_auto = nullptr;
+    HWND checkpoint_status = nullptr;
+    HWND page_title = nullptr;
+    HWND page_message = nullptr;
+    HWND modify_label = nullptr;
+    HWND quantity_label = nullptr;
+    HWND quantity_edit = nullptr;
+    std::array<HWND, 12> nav_buttons{};
+    PageId active_page = PageId::overview;
+    DWORD process_id = 0;
+    std::wstring process_path;
+    bool supported_build = false;
+    bool live_run_active = false;
+    bool library_filters_expanded = false;
+    bool detail_header_compact = false;
+    int detail_header_hover_action = 0;
+    int detail_header_press_action = 0;
+    int library_split_percent = 41;
+    bool portrait_focus_installed = false;
+    bool close_after_agent_unload = false;
+    std::vector<int> batch_basket_items;
+    std::vector<ModifierRow> custom_quick_rows;
+};
+
+} // namespace isaac_lens::controller

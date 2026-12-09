@@ -1,0 +1,3 @@
+#include "resource.h"
+
+IDI_APP_ICON ICON DISCARDABLE "..\\..\\assets\\isaac_lens.ico"

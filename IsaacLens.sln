@@ -1,0 +1,39 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.11819.183
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "IsaacLens.Agent", "src\agent\IsaacLens.Agent.vcxproj", "{A4D2A5AB-43B2-4A2F-A5F7-3F272C91D5F7}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "IsaacLens", "src\controller\IsaacLens.vcxproj", "{9423E58F-39E6-4C9A-A5BA-E73EE7C5509E}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "GameCompatibility", "tools\GameCompatibility.vcxproj", "{4D8C0B74-31D6-4492-97E7-2B2D1A3D1379}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "IsaacLens.Tests", "tests\IsaacLens.Tests.vcxproj", "{A5A0463D-D196-4DF0-A5CE-39B4E81385D7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A4D2A5AB-43B2-4A2F-A5F7-3F272C91D5F7}.Debug|Win32.ActiveCfg = Debug|Win32
+		{A4D2A5AB-43B2-4A2F-A5F7-3F272C91D5F7}.Debug|Win32.Build.0 = Debug|Win32
+		{A4D2A5AB-43B2-4A2F-A5F7-3F272C91D5F7}.Release|Win32.ActiveCfg = Release|Win32
+		{A4D2A5AB-43B2-4A2F-A5F7-3F272C91D5F7}.Release|Win32.Build.0 = Release|Win32
+		{9423E58F-39E6-4C9A-A5BA-E73EE7C5509E}.Debug|Win32.ActiveCfg = Debug|Win32
+		{9423E58F-39E6-4C9A-A5BA-E73EE7C5509E}.Debug|Win32.Build.0 = Debug|Win32
+		{9423E58F-39E6-4C9A-A5BA-E73EE7C5509E}.Release|Win32.ActiveCfg = Release|Win32
+		{9423E58F-39E6-4C9A-A5BA-E73EE7C5509E}.Release|Win32.Build.0 = Release|Win32
+		{4D8C0B74-31D6-4492-97E7-2B2D1A3D1379}.Debug|Win32.ActiveCfg = Debug|Win32
+		{4D8C0B74-31D6-4492-97E7-2B2D1A3D1379}.Debug|Win32.Build.0 = Debug|Win32
+		{4D8C0B74-31D6-4492-97E7-2B2D1A3D1379}.Release|Win32.ActiveCfg = Release|Win32
+		{4D8C0B74-31D6-4492-97E7-2B2D1A3D1379}.Release|Win32.Build.0 = Release|Win32
+		{A5A0463D-D196-4DF0-A5CE-39B4E81385D7}.Debug|Win32.ActiveCfg = Debug|Win32
+		{A5A0463D-D196-4DF0-A5CE-39B4E81385D7}.Debug|Win32.Build.0 = Debug|Win32
+		{A5A0463D-D196-4DF0-A5CE-39B4E81385D7}.Release|Win32.ActiveCfg = Release|Win32
+		{A5A0463D-D196-4DF0-A5CE-39B4E81385D7}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

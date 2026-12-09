@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations"><ProjectConfiguration Include="Release|Win32"><Configuration>Release</Configuration><Platform>Win32</Platform></ProjectConfiguration></ItemGroup>
+  <PropertyGroup Label="Globals"><VCProjectVersion>18.0</VCProjectVersion><ProjectGuid>{38D2C115-B35F-4C83-9A00-A43F239C609F}</ProjectGuid><WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion></PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration"><ConfigurationType>Application</ConfigurationType><UseDebugLibraries>false</UseDebugLibraries><PlatformToolset>v145</PlatformToolset><CharacterSet>Unicode</CharacterSet></PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup><TargetName Condition="'$(TargetName)'==''">UiRefreshWorkBenchmark</TargetName><InspectorSource Condition="'$(InspectorSource)'==''">$(ProjectDir)..\src\controller\room_entity_inspector.cpp</InspectorSource></PropertyGroup>
+  <ItemDefinitionGroup><ClCompile><WarningLevel>Level4</WarningLevel><TreatWarningAsError>true</TreatWarningAsError><LanguageStandard>stdcpp20</LanguageStandard><FunctionLevelLinking>true</FunctionLevelLinking><PreprocessorDefinitions>WIN32;NDEBUG;UNICODE;_UNICODE;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions><AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions><AdditionalIncludeDirectories>$(ProjectDir)..\src\controller;$(ProjectDir)..\src\shared;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories></ClCompile><Link><SubSystem>Console</SubSystem><OptimizeReferences>true</OptimizeReferences><AdditionalDependencies>comctl32.lib;imm32.lib;bcrypt.lib;gdiplus.lib;uxtheme.lib;dwmapi.lib;shell32.lib;%(AdditionalDependencies)</AdditionalDependencies></Link></ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="ui_refresh_work_benchmark.cpp" /><ClCompile Include="$(InspectorSource)" />
+    <ClCompile Include="..\src\controller\item_library_controller.cpp" /><ClCompile Include="..\src\controller\encyclopedia_controller.cpp" />
+    <ClCompile Include="..\src\controller\enemy_operations.cpp" /><ClCompile Include="..\src\controller\pocket_operations.cpp" />
+    <ClCompile Include="..\src\controller\detail_renderer.cpp" /><ClCompile Include="..\src\controller\detail_formatter.cpp" />
+    <ClCompile Include="..\src\controller\sqlite_item_database.cpp" /><ClCompile Include="..\src\controller\database.cpp" />
+    <ClCompile Include="..\src\controller\recommendation_manager.cpp" /><ClCompile Include="..\src\controller\trinket_catalog.cpp" /><ClCompile Include="..\src\controller\pickup_catalog.cpp" />
+    <ClCompile Include="..\src\controller\search.cpp" /><ClCompile Include="..\src\controller\text_utils.cpp" /><ClCompile Include="..\src\controller\ui_helpers.cpp" />
+    <ClCompile Include="..\src\controller\item_library_controls.cpp" /><ClCompile Include="..\src\controller\ui_control_style.cpp" /><ClCompile Include="..\src\controller\ui_paint_buffer.cpp" />
+    <ClCompile Include="..\src\controller\modifier_ui.cpp" /><ClCompile Include="..\src\controller\mutation_rules.cpp" /><ClCompile Include="..\src\controller\win32_utils.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

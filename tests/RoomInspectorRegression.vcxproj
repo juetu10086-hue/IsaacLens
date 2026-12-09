@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- Reuse the same production dependencies as the measured refresh path. -->
+  <PropertyGroup><TargetName>RoomInspectorRegression</TargetName></PropertyGroup>
+  <Import Project="..\tools\UiRefreshWorkBenchmark.vcxproj" />
+  <PropertyGroup><ProjectGuid>{5F910A17-03BC-4692-9949-5500B012844A}</ProjectGuid></PropertyGroup>
+  <ItemGroup><ClCompile Remove="ui_refresh_work_benchmark.cpp" /><ClCompile Include="room_inspector_regressions.cpp" /></ItemGroup>
+</Project>

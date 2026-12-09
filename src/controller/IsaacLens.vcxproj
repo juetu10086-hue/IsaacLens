@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32"><Configuration>Debug</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32"><Configuration>Release</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion><Keyword>Win32Proj</Keyword><ProjectGuid>{9423E58F-39E6-4C9A-A5BA-E73EE7C5509E}</ProjectGuid><RootNamespace>IsaacLens</RootNamespace><WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration"><ConfigurationType>Application</ConfigurationType><UseDebugLibraries>true</UseDebugLibraries><PlatformToolset>v145</PlatformToolset><CharacterSet>Unicode</CharacterSet></PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration"><ConfigurationType>Application</ConfigurationType><UseDebugLibraries>false</UseDebugLibraries><PlatformToolset>v145</PlatformToolset><WholeProgramOptimization>true</WholeProgramOptimization><CharacterSet>Unicode</CharacterSet></PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Label="Shared" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'"><Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" /></ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'"><Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" /></ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup><OutDir>$(SolutionDir)build\$(Configuration)\</OutDir><IntDir>$(SolutionDir)build\obj\$(ProjectName)\$(Configuration)\</IntDir><TargetName>IsaacLens</TargetName></PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile><WarningLevel>Level4</WarningLevel><SDLCheck>true</SDLCheck><PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;UNICODE;_UNICODE;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions><ConformanceMode>true</ConformanceMode><LanguageStandard>stdcpp20</LanguageStandard><AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions><AdditionalIncludeDirectories>$(ProjectDir)..\shared;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories></ClCompile>
+    <Link><SubSystem>Windows</SubSystem><GenerateDebugInformation>true</GenerateDebugInformation><AdditionalDependencies>bcrypt.lib;comctl32.lib;d3d11.lib;dcomp.lib;dxgi.lib;dwmapi.lib;gdiplus.lib;uxtheme.lib;%(AdditionalDependencies)</AdditionalDependencies></Link>
+    <Manifest><EnableDpiAwareness>PerMonitorHighDPIAware</EnableDpiAwareness></Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile><WarningLevel>Level4</WarningLevel><FunctionLevelLinking>true</FunctionLevelLinking><IntrinsicFunctions>true</IntrinsicFunctions><SDLCheck>true</SDLCheck><PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;UNICODE;_UNICODE;NOMINMAX;%(PreprocessorDefinitions)</PreprocessorDefinitions><ConformanceMode>true</ConformanceMode><LanguageStandard>stdcpp20</LanguageStandard><AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions><AdditionalIncludeDirectories>$(ProjectDir)..\shared;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories></ClCompile>
+    <Link><SubSystem>Windows</SubSystem><EnableCOMDATFolding>true</EnableCOMDATFolding><OptimizeReferences>true</OptimizeReferences><GenerateDebugInformation>true</GenerateDebugInformation><AdditionalDependencies>bcrypt.lib;comctl32.lib;d3d11.lib;dcomp.lib;dxgi.lib;dwmapi.lib;gdiplus.lib;uxtheme.lib;%(AdditionalDependencies)</AdditionalDependencies></Link>
+    <Manifest><EnableDpiAwareness>PerMonitorHighDPIAware</EnableDpiAwareness></Manifest>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ResourceCompile Include="app_icon.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\shared\game_build_catalog.h" />
+    <ClInclude Include="offline_data_loader.h" />
+    <ClInclude Include="library_collection.h" />
+    <ClInclude Include="library_visit_retry.h" />
+    <ClInclude Include="collection_replay_state.h" />
+    <ClInclude Include="catalog_interaction_rules.h" />
+    <ClInclude Include="room_catalog.h" />
+    <ClInclude Include="item_icon_rules.h" />
+    <ClInclude Include="item_detail_navigation.h" />
+    <ClInclude Include="user_operation_queue.h" />
+    <ClInclude Include="boss_practice_presets.h" />
+    <ClInclude Include="..\shared\game_build_probe.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="agent_connection.cpp" />
+    <ClCompile Include="agent_service.cpp" />
+    <ClCompile Include="agent_messages.cpp" />
+    <ClCompile Include="batch_commands.cpp" />
+    <ClCompile Include="detail_formatter.cpp" />
+    <ClCompile Include="detail_renderer.cpp" />
+    <ClCompile Include="encyclopedia_controller.cpp" />
+    <ClCompile Include="item_library_controller.cpp" />
+    <ClCompile Include="item_library_controls.cpp" />
+    <ClCompile Include="inventory_presenter.cpp" />
+    <ClCompile Include="offline_data_coordinator.cpp" />
+    <ClCompile Include="offline_data_loader.cpp" />
+    <ClCompile Include="library_collection.cpp" />
+    <ClCompile Include="room_catalog.cpp" />
+    <ClCompile Include="item_detail_navigation.cpp" />
+    <ClCompile Include="boss_practice_presets.cpp" />
+    <ClCompile Include="offline_data_provider.cpp" />
+    <ClCompile Include="sqlite_item_database.cpp" />
+    <ClCompile Include="loadout_controller.cpp" />
+    <ClCompile Include="loadout_ui_coordinator.cpp" />
+    <ClCompile Include="ui_dashboard_drawing.cpp" />
+    <ClCompile Include="ui_item_drawing.cpp" />
+    <ClCompile Include="ui_button_drawing.cpp" />
+    <ClCompile Include="ui_page_drawing.cpp" />
+    <ClCompile Include="ui_status_drawing.cpp" />
+    <ClCompile Include="ui_drawing_coordinator.cpp" />
+    <ClCompile Include="modifier_ui.cpp" />
+    <ClCompile Include="modifier_action.cpp" />
+    <ClCompile Include="value_transaction.cpp" />
+    <ClCompile Include="modifier_requests.cpp" />
+    <ClCompile Include="command_transport.cpp" />
+    <ClCompile Include="command_state.cpp" />
+    <ClCompile Include="hotkey_manager.cpp" />
+    <ClCompile Include="hotkey_settings_dialog.cpp" />
+    <ClCompile Include="item_operations.cpp" />
+    <ClCompile Include="room_operations.cpp" />
+    <ClCompile Include="teleport_panel.cpp" />
+    <ClInclude Include="teleport_panel.h" />
+    <ClCompile Include="boss_practice_live_panel.cpp" />
+    <ClInclude Include="boss_practice_live_panel.h" />
+    <ClInclude Include="..\shared\teleport_rules.h" />
+    <ClCompile Include="process_injection.cpp" />
+    <ClCompile Include="recommendation_manager.cpp" />
+    <ClCompile Include="mutation_input.cpp" />
+    <ClCompile Include="game_labels.cpp" />
+    <ClCompile Include="game_event_tracker.cpp" />
+    <ClCompile Include="test_checkpoint.cpp" />
+    <ClCompile Include="pocket_operations.cpp" />
+    <ClCompile Include="pickup_catalog.cpp" />
+    <ClCompile Include="trinket_catalog.cpp" />
+    <ClCompile Include="trinket_library_panel.cpp" />
+    <ClInclude Include="trinket_catalog.h" />
+    <ClInclude Include="trinket_library_panel.h" />
+    <ClInclude Include="trinket_operation_state.h" />
+    <ClInclude Include="..\shared\trinket_actions.h" />
+    <ClInclude Include="..\shared\trinket_inventory.h" />
+    <ClCompile Include="pickup_catalog_ui.cpp" />
+    <ClCompile Include="room_entity_inspector.cpp" />
+    <ClCompile Include="global_search.cpp" />
+    <ClCompile Include="enemy_operations.cpp" />
+    <ClCompile Include="agent_protocol.cpp" />
+    <ClCompile Include="agent_pipe_worker.cpp" />
+    <ClCompile Include="agent_result_router.cpp" />
+    <ClCompile Include="agent_state_adapter.cpp" />
+    <ClCompile Include="agent_ui_messages.cpp" />
+    <ClCompile Include="command_messages.cpp" />
+    <ClCompile Include="json_utils.cpp" />
+    <ClCompile Include="database.cpp" />
+    <ClCompile Include="game_state.cpp" />
+    <ClCompile Include="history_manager.cpp" />
+    <ClCompile Include="logging.cpp" />
+    <ClCompile Include="loadout_manager.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="modifier_drafts.cpp" />
+    <ClCompile Include="restore_scope_dialog.cpp" />
+    <ClCompile Include="connection_diagnostics.cpp" />
+    <ClCompile Include="library_fit_dialog.cpp" />
+    <ClInclude Include="modifier_drafts.h" />
+    <ClInclude Include="restore_scope_dialog.h" />
+    <ClInclude Include="connection_diagnostics.h" />
+    <ClInclude Include="library_fit_dialog.h" />
+    <ClCompile Include="mutation_rules.cpp" />
+    <ClCompile Include="search.cpp" />
+    <ClCompile Include="text_utils.cpp" />
+    <ClCompile Include="ui_helpers.cpp" />
+    <ClCompile Include="ui_control_style.cpp" />
+    <ClInclude Include="ui_control_style.h" />
+    <ClCompile Include="ui_paint_buffer.cpp" />
+    <ClInclude Include="ui_paint_buffer.h" />
+   <ClCompile Include="ui_command_router.cpp" />
+   <ClCompile Include="ui_draw_router.cpp" />
+   <ClCompile Include="ui_visibility.cpp" />
+   <ClCompile Include="ui_window_init.cpp" />
+   <ClCompile Include="ui_page_controller.cpp" />
+    <ClCompile Include="ui_refresh_scheduler.cpp" />
+    <ClCompile Include="target_refresh.cpp" />
+    <ClCompile Include="mutation_command_handlers.cpp" />
+    <ClCompile Include="mutation_service.cpp" />
+    <ClCompile Include="room_command_handlers.cpp" />
+    <ClCompile Include="ui_window_router.cpp" />
+   <ClCompile Include="ui_creation.cpp" />
+   <ClCompile Include="ui_layout.cpp" />
+  <ClCompile Include="ui_portrait_layout.cpp" />
+    <ClCompile Include="ui_quick_layout.cpp" />
+    <ClCompile Include="ui_floating_strip.cpp" />
+    <ClCompile Include="ui_floating_compositor.cpp" />
+   <ClCompile Include="ui_control_routing.cpp" />
+   <ClCompile Include="ui_background.cpp" />
+   <ClCompile Include="ui_assets.cpp" />
+   <ClCompile Include="ui_image_pipeline.cpp" />
+   <ClCompile Include="ui_group_box.cpp" />
+   <ClCompile Include="ui_page_metadata.cpp" />
+   <ClCompile Include="ui_basic_drawing.cpp" />
+   <ClCompile Include="ui_encyclopedia_lists.cpp" />
+    <ClCompile Include="ui_enemy_detail.cpp" />
+    <ClCompile Include="win32_utils.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="agent_connection.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="agent_service.h" />
+    <ClInclude Include="agent_messages.h" />
+    <ClInclude Include="batch_commands.h" />
+    <ClInclude Include="detail_formatter.h" />
+    <ClInclude Include="detail_renderer.h" />
+    <ClInclude Include="encyclopedia_controller.h" />
+    <ClInclude Include="item_library_controller.h" />
+    <ClInclude Include="item_library_controls.h" />
+    <ClInclude Include="inventory_presenter.h" />
+    <ClInclude Include="offline_data_coordinator.h" />
+    <ClInclude Include="loadout_controller.h" />
+    <ClInclude Include="loadout_ui_coordinator.h" />
+    <ClInclude Include="ui_dashboard_drawing.h" />
+    <ClInclude Include="ui_item_drawing.h" />
+    <ClInclude Include="ui_button_drawing.h" />
+    <ClInclude Include="ui_page_drawing.h" />
+    <ClInclude Include="ui_status_drawing.h" />
+    <ClInclude Include="ui_drawing_coordinator.h" />
+    <ClInclude Include="modifier_ui.h" />
+    <ClInclude Include="modifier_action.h" />
+    <ClInclude Include="value_transaction.h" />
+    <ClInclude Include="modifier_requests.h" />
+    <ClInclude Include="command_transport.h" />
+    <ClInclude Include="command_state.h" />
+    <ClInclude Include="controller_context.h" />
+    <ClInclude Include="command_types.h" />
+    <ClInclude Include="controller_command_registry.h" />
+    <ClInclude Include="controller_types.h" />
+    <ClInclude Include="database.h" />
+    <ClInclude Include="game_state.h" />
+    <ClInclude Include="history_manager.h" />
+    <ClInclude Include="hotkey_manager.h" />
+    <ClInclude Include="hotkey_settings_dialog.h" />
+    <ClInclude Include="item_operations.h" />
+    <ClInclude Include="room_operations.h" />
+    <ClInclude Include="process_injection.h" />
+    <ClInclude Include="recommendation_manager.h" />
+    <ClInclude Include="mutation_input.h" />
+    <ClInclude Include="game_labels.h" />
+    <ClInclude Include="game_event_tracker.h" />
+    <ClInclude Include="test_checkpoint.h" />
+    <ClInclude Include="pocket_operations.h" />
+    <ClInclude Include="pickup_catalog.h" />
+    <ClInclude Include="pickup_sprite_frames.h" />
+    <ClInclude Include="pickup_catalog_ui.h" />
+    <ClInclude Include="room_entity_inspector.h" />
+    <ClInclude Include="global_search.h" />
+    <ClInclude Include="isaacbox_search_keywords.h" Condition="Exists('$(MSBuildProjectDirectory)\isaacbox_search_keywords.h')" />
+    <ClInclude Include="enemy_operations.h" />
+    <ClInclude Include="agent_protocol.h" />
+    <ClInclude Include="agent_pipe_worker.h" />
+    <ClInclude Include="agent_result_router.h" />
+    <ClInclude Include="agent_state_adapter.h" />
+    <ClInclude Include="agent_ui_messages.h" />
+    <ClInclude Include="command_messages.h" />
+    <ClInclude Include="json_utils.h" />
+    <ClInclude Include="logging.h" />
+    <ClInclude Include="loadout_manager.h" />
+    <ClInclude Include="mutation_rules.h" />
+    <ClInclude Include="user_operation_queue.h" />
+    <ClInclude Include="user_operation_policy.h" />
+    <ClInclude Include="modifier_feedback_lifecycle.h" />
+    <ClInclude Include="..\shared\protocol.h" />
+    <ClInclude Include="..\shared\collectible_readback.h" />
+    <ClInclude Include="..\shared\equipment_command_rules.h" />
+    <ClInclude Include="..\shared\resource_command_rules.h" />
+    <ClInclude Include="..\shared\health_layout_rules.h" />
+    <ClInclude Include="search.h" />
+    <ClInclude Include="text_utils.h" />
+    <ClInclude Include="ui_helpers.h" />
+    <ClInclude Include="ui_messages.h" />
+    <ClInclude Include="ui_wheel_scroll.h" />
+   <ClInclude Include="ui_command_router.h" />
+   <ClInclude Include="ui_draw_router.h" />
+   <ClInclude Include="ui_visibility.h" />
+   <ClInclude Include="ui_window_init.h" />
+   <ClInclude Include="ui_page_controller.h" />
+    <ClInclude Include="ui_refresh_scheduler.h" />
+    <ClInclude Include="target_refresh.h" />
+    <ClInclude Include="mutation_command_handlers.h" />
+    <ClInclude Include="mutation_service.h" />
+    <ClInclude Include="room_command_handlers.h" />
+    <ClInclude Include="ui_window_router.h" />
+   <ClInclude Include="ui_creation.h" />
+   <ClInclude Include="ui_layout.h" />
+  <ClInclude Include="ui_portrait_layout.h" />
+  <ClInclude Include="ui_quick_layout.h" />
+    <ClInclude Include="ui_floating_strip.h" />
+    <ClInclude Include="ui_floating_motion.h" />
+  <ClInclude Include="ui_floating_compositor.h" />
+  <ClInclude Include="ui_quick_panel.h" />
+   <ClInclude Include="ui_control_routing.h" />
+   <ClInclude Include="ui_background.h" />
+   <ClInclude Include="ui_assets.h" />
+   <ClInclude Include="ui_image_pipeline.h" />
+   <ClInclude Include="ui_group_box.h" />
+   <ClInclude Include="ui_page_metadata.h" />
+   <ClInclude Include="ui_basic_drawing.h" />
+   <ClInclude Include="ui_encyclopedia_lists.h" />
+    <ClInclude Include="ui_enemy_detail.h" />
+    <ClInclude Include="offline_data_provider.h" />
+    <ClInclude Include="sqlite_item_database.h" />
+    <ClInclude Include="ui_types.h" />
+    <ClInclude Include="ui_context.h" />
+    <ClInclude Include="ui_runtime_state.h" />
+    <ClInclude Include="win32_utils.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ui_creation_body.inl" />
+  </ItemGroup>
+  <PropertyGroup>
+    <ControllerRuntimeAssets Condition="Exists('$(SolutionDir)Release_Portable\isaac_lens.manifest.tsv')">$(SolutionDir)Release_Portable\</ControllerRuntimeAssets>
+    <ControllerRuntimeAssets Condition="'$(ControllerRuntimeAssets)'==''">$(SolutionDir)assets\</ControllerRuntimeAssets>
+    <ControllerItemPoolsPath>$(ControllerRuntimeAssets)item_pools_repp.tsv</ControllerItemPoolsPath>
+    <ControllerItemPoolsPath Condition="'$(ControllerRuntimeAssets)'=='$(SolutionDir)assets\'">$(SolutionDir)generated_data\item_pools_repp.tsv</ControllerItemPoolsPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <ControllerAsset Include="$(ControllerRuntimeAssets)basement_notebook_texture.png" />
+    <ControllerAsset Include="$(ControllerRuntimeAssets)item_search_aliases_zh.tsv" />
+    <ControllerAsset Include="$(ControllerRuntimeAssets)item_metadata.tsv" />
+    <ControllerAsset Include="$(ControllerRuntimeAssets)isaac_lens.db" />
+    <ControllerAsset Include="$(ControllerRuntimeAssets)isaac_lens.manifest.tsv" />
+    <ControllerAsset Include="$(ControllerRuntimeAssets)isaac_lens.report.json" />
+    <ControllerAsset Include="$(ControllerRuntimeAssets)wiki_items.tsv" />
+    <ControllerAsset Include="$(ControllerRuntimeAssets)wiki_items_zh.tsv" />
+    <ControllerAsset Include="$(ControllerRuntimeAssets)wiki_enemies_zh.tsv" />
+    <ControllerAsset Include="$(ControllerRuntimeAssets)wiki_pocket_zh.tsv" />
+    <ControllerAsset Include="$(ControllerItemPoolsPath)" />
+    <ControllerAsset Include="$(ControllerRuntimeAssets)recommendation_rules.tsv;$(ControllerRuntimeAssets)item_effects.tsv;$(ControllerRuntimeAssets)enemy_room_locations.tsv;$(ControllerRuntimeAssets)room_catalog.tsv"
+                     Condition="'$(ControllerRuntimeAssets)'=='$(SolutionDir)Release_Portable\'" />
+    <ControllerAsset Include="$(SolutionDir)recommendation_rules.tsv;$(SolutionDir)item_effects.tsv"
+                     Condition="'$(ControllerRuntimeAssets)'=='$(SolutionDir)assets\'" />
+  </ItemGroup>
+  <ItemGroup>
+    <ControllerIcon Include="$(ControllerRuntimeAssets)item_icons\**\*.png" />
+    <ControllerEnemyIcon Include="$(ControllerRuntimeAssets)enemy_icons\**\*.png" />
+    <ControllerPlayerPortrait Include="$(ControllerRuntimeAssets)player_portraits\*.png"
+                              Exclude="$(ControllerRuntimeAssets)player_portraits\source_*.png" />
+    <ControllerUiIcon Include="$(ControllerRuntimeAssets)ui_icons\*.png" />
+    <ControllerUiAsset Include="$(ControllerRuntimeAssets)ui_icons\pocket_card_sprites.tsv"
+                        Condition="Exists('$(ControllerRuntimeAssets)ui_icons\pocket_card_sprites.tsv')" />
+    <ControllerFont Include="$(ControllerRuntimeAssets)fonts\*.otf" />
+    <ControllerFontLicense Include="$(ControllerRuntimeAssets)fonts\OFL.txt" />
+    <ControllerMedia Include="$(ControllerRuntimeAssets)media\**\*" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <Target Name="CopyControllerAssets" AfterTargets="Build" Condition="'$(CopyControllerAssets)'=='true'">
+    <Copy SourceFiles="@(ControllerAsset)" DestinationFolder="$(OutDir)" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(ControllerIcon)"
+          DestinationFiles="@(ControllerIcon->'$(OutDir)item_icons\%(RecursiveDir)%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(ControllerEnemyIcon)"
+          DestinationFiles="@(ControllerEnemyIcon->'$(OutDir)enemy_icons\%(RecursiveDir)%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(ControllerPlayerPortrait)"
+          DestinationFiles="@(ControllerPlayerPortrait->'$(OutDir)player_portraits\%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(ControllerUiIcon)"
+          DestinationFiles="@(ControllerUiIcon->'$(OutDir)ui_icons\%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(ControllerUiAsset)"
+          DestinationFiles="@(ControllerUiAsset->'$(OutDir)ui_icons\%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(ControllerFont)"
+          DestinationFiles="@(ControllerFont->'$(OutDir)fonts\%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(ControllerFontLicense)"
+          DestinationFiles="@(ControllerFontLicense->'$(OutDir)fonts\%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(ControllerMedia)"
+          DestinationFiles="@(ControllerMedia->'$(OutDir)media\%(RecursiveDir)%(Filename)%(Extension)')"
+          SkipUnchangedFiles="true" />
+  </Target>
+  <ImportGroup Label="ExtensionTargets" />
+</Project>
